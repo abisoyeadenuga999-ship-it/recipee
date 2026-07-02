@@ -1,0 +1,82 @@
+body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            width: 100%;
+            max-width: 420px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 28px rgba(0,0,0,0.1);
+            padding: 28px;
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .field-group {
+            margin-bottom: 18px;
+        }
+        .field-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+        .field-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 0.5px solid lightslategray;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.2s ease;
+        }
+        .field-group input:focus {
+            outline: none;
+            border-color: #4c84ff;
+            box-shadow: 0 0 0 3px rgba(76,132,255,0.12);
+        }
+        .error-message {
+            color: red;
+            font-size: 0.9rem;
+            margin-top: 6px;
+            min-height: 18px;
+        }
+        .success-message,
+        .form-error {
+            padding: 12px 14px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        .success-message {
+            background: white;
+            color: green;
+            border: 1px solid lightseagreen;
+        }
+        .form-error {
+            background: #fdecea;
+            color: red;
+            border: 1px solid lightcoral;
+        }
+        button {
+            width: 100%;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        button:hover {
+            background: lightskyblue;
+        }
